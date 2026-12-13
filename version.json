@@ -1,6 +1,6 @@
 {
   "version": "1.4",
   "apk": "https://raw.githubusercontent.com/sluxe26/pc-power-app/main/PC-Power.apk",
-  "pc_version": "1.3",
+  "pc_version": "1.4",
   "notes": "화면 위쪽 여백 수정, 앱 열 때마다 새 버전 확인"
 }
